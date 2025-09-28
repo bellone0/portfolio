@@ -1,0 +1,3 @@
+git add .
+git commit -m "Configuration pour déploiement Render"
+git push origin main
